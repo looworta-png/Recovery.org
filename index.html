@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Recover.org :: Early 2000s Media &amp; GoldSrc Preservation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Retro Marquee & Header Table -->
+  <table class="main-frame" width="900" align="center" cellspacing="0" cellpadding="6">
+    <tr>
+      <td class="header-banner" colspan="2">
+        <div class="site-title">:: Recover.org ::</div>
+        <div class="site-subtitle">DECENTRALIZED MEDIA RECOVERY EXECUTION (MRE) &amp; ENGINE DECOMPILATION EXECUTION (EDE)</div>
+        <marquee behavior="scroll" direction="left" scrollamount="4" class="retro-marquee">
+          [NOTICE] READ-WRITE ARCHIVE ACTIVE // EARLY 2000s FLASH (.SWF/.FLA) &amp; GOLDSRC DECOMPILATIONS // ALL HARMFUL ATTACHED CODE MUST CARRY A WARNING &amp; SEPARATE DOWNLOAD BUTTON // 3 RULE BREAKS ACROSS 2+ POSTS = 72-HOUR TERMINATION NOTICE!
+        </marquee>
+      </td>
+    </tr>
+
+    <!-- Navigation & Account Status Bar -->
+    <tr>
+      <td class="nav-bar" colspan="2">
+        <button class="retro-btn" onclick="filterTrack('ALL')">[ALL RECOVERIES (<span id="stat-total">0</span>)]</button>
+        <button class="retro-btn" onclick="filterTrack('MRE')">[MRE :: FLASH &amp; MEDIA (<span id="stat-mre">0</span>)]</button>
+        <button class="retro-btn" onclick="filterTrack('EDE')">[EDE :: GOLDSRC DECOMPS (<span id="stat-ede">0</span>)]</button>
+        <a href="#submit-section"><button class="retro-btn">[+ SUBMIT RECOVERY]</button></a>
+      </td>
+    </tr>
+    <tr>
+      <td class="status-bar" colspan="2" id="account-status-panel">
+        Loading contributor status...
+      </td>
+    </tr>
+
+    <!-- Main Content Columns -->
+    <tr>
+      <!-- Left Sidebar: Rules & Info -->
+      <td width="240" valign="top" class="sidebar">
+        <div class="box-header">:: MANDATORY 5 RULES ::</div>
+        <div class="box-body small-text">
+          <p><b>1. HARMFUL WARNING:</b> Harmful media/code without a warning is strictly forbidden.</p>
+          <p><b>2. CONTENT VIEWER:</b> Must include a file manifest so users can verify against originals.</p>
+          <p><b>3. OS SUPPORT:</b> Executables must support Windows, Linux, or Mac.</p>
+          <p><b>4. IMAGE &amp; NAME:</b> Include original media picture &amp; accurate/similar name (exempt if none exists).</p>
+          <p><b>5. README / MD:</b> Must include a README or Markdown file with recovery details.</p>
+          <hr class="retro-hr">
+          <p style="color:#ff6666;"><b>3-STRIKE POLICY:</b> Breaking 3 rules across 2+ posts triggers a <b>72-hour termination notice</b>.</p>
+        </div>
+
+        <br>
+
+        <div class="box-header">:: MIRROR NETWORK ::</div>
+        <div class="box-body small-text">
+          * Primary Node: Recover<br>
+          * Backup: Internet Archive<br>
+          * Code ZIP Pass: <code>infected</code>
+        </div>
+      </td>
+
+      <!-- Right Main Feed & Content Viewer -->
+      <td width="660" valign="top" class="content-area">
+        
+        <!-- Hidden Content Viewer & README Inspector (Rule 2 & Rule 5) -->
+        <div id="content-viewer-box" class="viewer-panel" style="display:none;">
+          <div class="box-header">
+            <span id="viewer-title">CONTENT VIEWER</span>
+            <button class="retro-btn danger" style="float:right;" onclick="closeViewer()">[X CLOSE]</button>
+          </div>
+          <div class="box-body">
+            <b>[FILE TREE &amp; HASH MANIFEST - RULE 2 DIFF CHECK]</b>
+            <pre id="viewer-manifest" class="code-box"></pre>
+            <b>[README.md DOCUMENTATION - RULE 5]</b>
+            <pre id="viewer-readme" class="code-box"></pre>
+          </div>
+        </div>
+
+        <!-- Live Archive Feed -->
+        <div class="box-header">:: VERIFIED &amp; QUARANTINED RECOVERIES ::</div>
+        <div id="archive-feed" class="box-body">
+          <!-- Populated dynamically by app.js -->
+        </div>
+
+        <br>
+
+        <!-- Read-Write Contributor Submission Form -->
+        <div id="submit-section" class="box-header">:: SUBMIT NEW RECOVERY (WRITE-READ ACCESS) ::</div>
+        <div class="box-body">
+          <form id="recovery-form">
+            <table width="100%" cellspacing="2" cellpadding="4" class="small-text">
+              <tr>
+                <td width="160"><b>TRACK:</b></td>
+                <td>
+                  <select id="inp-track" class="retro-input">
+                    <option value="MRE">MRE (Media Recovery Execution)</option>
+                    <option value="EDE">EDE (Engine Decompilation Execution)</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <td><b>MEDIA / BUILD NAME:</b></td>
+                <td><input type="text" id="inp-title" class="retro-input" size="40" placeholder="e.g. Madness_Interactive_2003.swf"></td>
+              </tr>
+              <tr>
+                <td><b>ORIGINAL PICTURE URL:</b></td>
+                <td>
+                  <input type="text" id="inp-img" class="retro-input" size="30" placeholder="http://... or leave blank">
+                  <label><input type="checkbox" id="inp-no-img"> No original picture exists (Rule 4 exempt)</label>
+                </td>
+              </tr>
+              <tr>
+                <td><b>SUPPORTED OS (RULE 3):</b></td>
+                <td>
+                  <label><input type="checkbox" name="os" value="Windows" checked> Windows</label>
+                  <label><input type="checkbox" name="os" value="Linux"> Linux</label>
+                  <label><input type="checkbox" name="os" value="Mac"> Mac</label>
+                </td>
+              </tr>
+              <tr>
+                <td><b>ATTACHED CODE (RULE 1):</b></td>
+                <td>
+                  <label><input type="checkbox" id="inp-has-code"> Includes separate attached code download</label><br>
+                  <label><input type="checkbox" id="inp-harmful"> Contains harmful code/payloads</label><br>
+                  <label><input type="checkbox" id="inp-warning"> Include mandatory HARMFUL WARNING banner</label>
+                </td>
+              </tr>
+              <tr>
+                <td valign="top"><b>CONTENT MANIFEST (RULE 2):</b></td>
+                <td><textarea id="inp-manifest" class="retro-input" rows="3" cols="50" placeholder="List files &amp; SHA-256 hashes so users can verify against original media..."></textarea></td>
+              </tr>
+              <tr>
+                <td valign="top"><b>README.md INFO (RULE 5):</b></td>
+                <td><textarea id="inp-readme" class="retro-input" rows="3" cols="50" placeholder="# Recovery Notes&#10;Describe provenance, Flash/GoldSrc build version, and instructions..."></textarea></td>
+              </tr>
+              <tr>
+                <td></td>
+                <td><button type="submit" class="retro-btn">[UPLOAD TO ARCHIVE]</button></td>
+              </tr>
+            </table>
+          </form>
+        </div>
+
+      </td>
+    </tr>
+
+    <!-- Footer -->
+    <tr>
+      <td class="footer" colspan="2" align="center">
+        Recover.org (c) 2003-2026 // Best viewed at 1024x768 // Powered by HTML 4.01 &amp; Pure JS
+      </td>
+    </tr>
+  </table>
+
+  <script src="app.js"></script>
+</body>
+</html>

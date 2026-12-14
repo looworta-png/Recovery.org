@@ -1,0 +1,220 @@
+/* ==========================================================
+   MREXTREME-Recover.org :: Early 2000s Web 1.0 Stylesheet
+   ========================================================== */
+
+body {
+  background-color: #0b101b;
+  background-image: radial-gradient(#1a263d 1px, transparent 1px);
+  background-size: 16px 16px;
+  color: #d0dcf0;
+  font-family: Verdana, Tahoma, Arial, sans-serif;
+  font-size: 12px;
+  margin: 12px;
+}
+
+/* Main 900px Fixed-Width Retro Table */
+.main-frame {
+  background-color: #131c2e;
+  border: 2px outset #4b6594;
+}
+
+/* Top Banner & Marquee */
+.header-banner {
+  background: linear-gradient(180deg, #1f3358 0%, #0f192d 100%);
+  border-bottom: 2px solid #4b6594;
+  padding: 10px;
+}
+
+.site-title {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 22px;
+  font-weight: bold;
+  color: #66ccff;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 0px #000000;
+}
+
+.site-subtitle {
+  font-size: 10px;
+  color: #9bb5e0;
+  margin-top: 2px;
+  margin-bottom: 6px;
+}
+
+.retro-marquee {
+  background-color: #000000;
+  color: #00ff66;
+  border: 1px inset #4b6594;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11px;
+  padding: 3px 0;
+}
+
+/* Navigation & Account Status Bars */
+.nav-bar {
+  background-color: #18253d;
+  border-bottom: 1px solid #3a5078;
+  padding: 6px;
+}
+
+.status-bar {
+  background-color: #0e1524;
+  border-bottom: 2px solid #3a5078;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11px;
+  padding: 6px 8px;
+}
+
+.blink-green {
+  color: #00ff66;
+  font-weight: bold;
+}
+
+/* Columns & Section Boxes */
+.sidebar {
+  background-color: #101829;
+  border-right: 1px solid #3a5078;
+}
+
+.content-area {
+  background-color: #131c2e;
+}
+
+.box-header {
+  background: linear-gradient(90deg, #27406e 0%, #192947 100%);
+  border: 1px outset #5a78ad;
+  color: #ffffff;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  font-size: 12px;
+  padding: 4px 8px;
+}
+
+.box-body {
+  background-color: #0f1726;
+  border: 1px solid #3a5078;
+  border-top: none;
+  padding: 8px;
+}
+
+.small-text {
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.retro-hr {
+  border: 0;
+  border-top: 1px dashed #3a5078;
+  margin: 8px 0;
+}
+
+/* Classic Beveled Buttons & Inputs */
+.retro-btn {
+  background-color: #24385c;
+  color: #e6f0ff;
+  border: 2px outset #6889c4;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 8px;
+  cursor: pointer;
+  margin-right: 4px;
+}
+
+.retro-btn:hover {
+  background-color: #324d7d;
+  color: #ffffff;
+}
+
+.retro-btn:active {
+  border-style: inset;
+}
+
+.retro-btn.danger {
+  background-color: #6b1414;
+  border-color: #c44d4d;
+  color: #ffdddd;
+}
+
+.retro-btn.danger:hover {
+  background-color: #8f1b1b;
+}
+
+.retro-input {
+  background-color: #070b14;
+  color: #00ff66;
+  border: 2px inset #4b6594;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11px;
+  padding: 3px 5px;
+}
+
+/* Archive Entry Cards */
+.entry-card {
+  background-color: #162136;
+  border: 1px solid #435d8a;
+  margin-bottom: 8px;
+  padding: 4px;
+}
+
+.entry-card.violated {
+  border: 2px solid #cc3333;
+  background-color: #241318;
+}
+
+/* Warning & Strike Banners */
+.warning-banner {
+  background-color: #4d0f0f;
+  border: 1px solid #ff4444;
+  color: #ffcccc;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 5px 7px;
+  margin-top: 5px;
+}
+
+.strike-banner {
+  background-color: #3d2b08;
+  border: 1px solid #ffaa00;
+  color: #ffe699;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11px;
+  padding: 5px 7px;
+  margin-top: 5px;
+}
+
+/* Content Viewer & Code Boxes */
+.viewer-panel {
+  margin-bottom: 12px;
+  border: 2px solid #66ccff;
+}
+
+.code-box {
+  background-color: #05080f;
+  color: #66ff99;
+  border: 1px inset #3a5078;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11px;
+  padding: 8px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+/* Footer */
+.footer {
+  background-color: #0a0f1a;
+  border-top: 2px solid #3a5078;
+  color: #7d96c4;
+  font-size: 10px;
+  padding: 8px;
+}
+
+code {
+  background-color: #000000;
+  color: #ffcc00;
+  padding: 1px 4px;
+  border: 1px solid #3a5078;
+}
